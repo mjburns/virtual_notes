@@ -41,11 +41,10 @@ For mounting the Mediaflux WERG drive:
 
 WORKED
 
-sudo mount -t cifs //mediaflux.researchsoftware.unimelb.edu.au/proj-2200_werg-1128.4.1638 \
-/mnt/research \
--o username=burnsm,rw,uid=$(id -u),gid=$(id -g),vers=3.0
-
-
+sudo mount -t cifs \
+  //mediaflux.researchsoftware.unimelb.edu.au/proj-2200_werg-1128.4.1638 \
+  /mnt/research \
+  -o user=burnsm,domain=unimelb,rw,uid=$(id -u),gid=$(id -g)
 
 Now for Mediaflux, create a directory:
 
