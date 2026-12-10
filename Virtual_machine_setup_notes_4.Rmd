@@ -45,13 +45,7 @@ Then mount:
 
 `sudo mount -t cifs //128.250.56.118/proj-6600_monbulk_platypus-1128.4.857 /mnt/Mediaflux -o user=burnsm,domain=unimelb,uid=$UID,gid=$(id -g)`
 
-
-
-
-
-
-
-## Install Anaconda
+## Install Anaconda (notes before AI really became more commonly used)
 
 We need to be able to install Python into a `conda` virtual environment. I've found a good way to do this is use Anaconda Navigator. First download Anaconda (<https://www.anaconda.com/download>) (you will need to provide an email address) and following the relevant instructions. The install step is to load a terminal and type in `bash XXX` where XXX is the Anaconda installation file. Make sure the bash command is installed as a regular user. We don't need a shared, system-wide install for this virtual machine.
 
@@ -125,8 +119,5 @@ The actual model path is here: `/mnt/research/wergProj/MONBULK/Platypus_AI/Yi_Mo
 
 The model is the checkpoint that resulted in the highest validation performance during training. It is saved when the model performs better than any previous epoch. An older model trained by Yi Zhen (`last.pt`) is the checkpoint from the final epoch of training, regardless of performance.
 
-
 #Path("/mnt/research/wergData/Platypus_AI_CS/Images/AI Training October 2025")
 
-
-## Using the YOLO model
